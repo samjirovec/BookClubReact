@@ -1,0 +1,101 @@
+.primary-color-bg {
+    background-color: #2A4C3A !important; // Bootstrap primary color
+}
+
+.primary-color-text {
+    color: #2A4C3A !important; // Bootstrap primary color
+}
+
+.secondary-color-bg {
+    background-color: #F5F9E9 !important; // Bootstrap secondary color
+}
+
+.secondary-color-text {
+    color: #F5F9E9 !important; // Bootstrap secondary color
+}
+
+.accent-color-bg {
+    background-color: #8B6F47 !important; // Bootstrap accent color
+}
+
+.accent-color-text {
+    color: #8B6F47 !important; // Bootstrap accent color
+}
+
+.light-accent-color-bg {
+    background-color: #C5D1A2 !important; // Bootstrap accent color for hover or active states
+}
+
+.light-accent-color-text {
+    color: #C5D1A2 !important; // Bootstrap accent color for hover or active states
+}
+
+.highlight-color-bg {
+    background-color: #5E8C61 !important; // Bootstrap accent color for highlighted text or elements
+}
+
+.highlight-color-text {
+    color: #5E8C61 !important; // Bootstrap accent color for highlighted text or elements
+}
+
+.canopy-color-bg {
+    background-color: #1A332C !important; // Canopy color for backgrounds
+}
+
+.canopy-color-text {
+    color: #1A332C !important; // Canopy color for text
+}
+
+.accent-color-hover {
+    &:hover {
+        color: #8B6F47 !important; // Lighter shade for hover effect
+    }
+}
+
+.animated-underline {
+  position: relative;
+  display: inline-block;
+}
+
+.animated-underline::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+  background: #8B6F47; // Accent color
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+}
+
+.animated-underline:hover::after,
+.animated-underline:focus::after {
+  transform: scaleX(1);
+}
+
+.gorilla-icon-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+}
+
+.gorilla-bg {
+  position: absolute;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #5E8C61 60%, transparent 100%);
+  opacity: 0.5;
+  z-index: 0;
+}
+
+.gorilla-emoji {
+  position: relative;
+  z-index: 1;
+  font-size: 40px;
+}
